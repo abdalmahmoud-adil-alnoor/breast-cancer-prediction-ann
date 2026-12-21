@@ -2,9 +2,14 @@
 
 A machine-learning project that uses an artificial neural network (ANN) to predict breast cancer outcomes from diagnostic features. The project focuses on building, training, and evaluating a neural-network classifier, including a confusion-matrix view of model performance.
 
+## Results image
+
+![Confusion matrix](confusion-matrix.png)
+
 ## Contents
 
 - `breast-cancer-prediction-ann.zip` — the complete project archive. Download and extract it to access the project files.
+- `confusion-matrix.png` — results image shown above.
 - `README.md` — this documentation.
 
 ## Approach
@@ -23,4 +28,3 @@ A machine-learning project that uses an artificial neural network (ANN) to predi
 ## Notes
 
 This repository is for education and portfolio demonstration. It is not a medical device and must not be used for clinical diagnosis or treatment decisions.
-## Results image![Confusion matrix](confusion-matrix.png)
