@@ -23,3 +23,4 @@ A machine-learning project that uses an artificial neural network (ANN) to predi
 ## Notes
 
 This repository is for education and portfolio demonstration. It is not a medical device and must not be used for clinical diagnosis or treatment decisions.
+## Results image![Confusion matrix](confusion-matrix.png)
