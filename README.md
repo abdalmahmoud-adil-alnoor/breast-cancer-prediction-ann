@@ -28,3 +28,7 @@ A machine-learning project that uses an artificial neural network (ANN) to predi
 ## Notes
 
 This repository is for education and portfolio demonstration. It is not a medical device and must not be used for clinical diagnosis or treatment decisions.
+
+## Portfolio
+
+Project page: [Breast Cancer Prediction ANN by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/breast-cancer-prediction-ann/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/breast-cancer-prediction-ann/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
