@@ -1,0 +1,192 @@
+{
+  "dataset": "Wisconsin Diagnostic Breast Cancer, loaded with scikit-learn load_breast_cancer (UCI Machine Learning Repository)",
+  "samples": 569,
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "class_counts": {
+    "malignant": 212,
+    "benign": 357
+  },
+  "train_samples": 455,
+  "test_samples": 114,
+  "split": "stratified 80/20, random state 42",
+  "ann_epochs_trained": 17,
+  "ann_cross_validation_accuracy_mean": 0.9692307692307691,
+  "ann_cross_validation_accuracy_std": 0.008223422828074567,
+  "models": {
+    "ANN (MLP 32-16)": {
+      "train": {
+        "accuracy": 0.9846153846153847,
+        "precision": 0.9793103448275862,
+        "recall": 0.9964912280701754,
+        "f1": 0.9878260869565217,
+        "roc_auc": 0.9924251805985552,
+        "confusion_matrix": [
+          [
+            164,
+            6
+          ],
+          [
+            1,
+            284
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9824561403508771,
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1": 0.9861111111111112,
+        "roc_auc": 0.996031746031746,
+        "confusion_matrix": [
+          [
+            41,
+            1
+          ],
+          [
+            1,
+            71
+          ]
+        ]
+      }
+    },
+    "Logistic Regression": {
+      "train": {
+        "accuracy": 0.989010989010989,
+        "precision": 0.9861111111111112,
+        "recall": 0.9964912280701754,
+        "f1": 0.9912739965095986,
+        "roc_auc": 0.9974819401444789,
+        "confusion_matrix": [
+          [
+            166,
+            4
+          ],
+          [
+            1,
+            284
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9824561403508771,
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1": 0.9861111111111112,
+        "roc_auc": 0.9953703703703703,
+        "confusion_matrix": [
+          [
+            41,
+            1
+          ],
+          [
+            1,
+            71
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "train": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            170,
+            0
+          ],
+          [
+            0,
+            285
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9473684210526315,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "f1": 0.9583333333333334,
+        "roc_auc": 0.9937169312169313,
+        "confusion_matrix": [
+          [
+            39,
+            3
+          ],
+          [
+            3,
+            69
+          ]
+        ]
+      }
+    },
+    "Support Vector Machine": {
+      "train": {
+        "accuracy": 0.9824175824175824,
+        "precision": 0.9792387543252595,
+        "recall": 0.9929824561403509,
+        "f1": 0.9860627177700348,
+        "roc_auc": 0.9980185758513932,
+        "confusion_matrix": [
+          [
+            164,
+            6
+          ],
+          [
+            2,
+            283
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.9824561403508771,
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1": 0.9861111111111112,
+        "roc_auc": 0.9950396825396826,
+        "confusion_matrix": [
+          [
+            41,
+            1
+          ],
+          [
+            1,
+            71
+          ]
+        ]
+      }
+    }
+  }
+}
